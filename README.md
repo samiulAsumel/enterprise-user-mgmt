@@ -137,3 +137,7 @@ bob,reset-faillock
 ## License
 
 MIT — free to use, modify, and adapt for your environment.
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
